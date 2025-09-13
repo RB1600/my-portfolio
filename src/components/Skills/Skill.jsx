@@ -17,7 +17,7 @@ const Skill = () => {
               <div className="cardTitle">Backend</div>
               <div className="skillTechnology">
                 <div className="skillTechName">Node.js</div>
-               
+                <div className="skillTechName">Express.js</div>
                 <div className="skillTechName">PHP</div>
               </div>
             </div>
