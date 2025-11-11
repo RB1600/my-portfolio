@@ -6,7 +6,7 @@ const Contact = () => {
     const handleSubmit = (e)=>{
         e.preventDefault();
     setSending(true)
-        emailJs.sendForm('service_0cw8sje', 'template_242nkaf', e.target, 'N11ZhYka0z6dMLreh')
+        emailJs.sendForm('', '', e.target, '')
         .then((result)=>{
           console.log('Email successfully sent!', result.text);
           alert("Message Sent")
